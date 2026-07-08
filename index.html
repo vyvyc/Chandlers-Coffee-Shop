@@ -3,136 +3,234 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Chandlers Coffee Shop homepage concept for visitor-focused cafe and restaurant discovery in Paignton.">
+    <meta name="description" content="Chandlers Coffee Shop on Torbay Road in Paignton, serving breakfast, lunch, afternoon tea, cream teas, hot drinks, and relaxed licensed cafe plates.">
+    <meta property="og:title" content="Chandlers Coffee Shop | Paignton">
+    <meta property="og:description" content="A family-run licensed cafe for breakfast, lunch, afternoon tea, cream teas, and coffee on Torbay Road in Paignton.">
+    <meta property="og:image" content="https://vyvyc.github.io/Chandlers-Coffee-Shop/assets/chandlers-hero.jpg">
     <title>Chandlers Coffee Shop | Paignton</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%232f6f73'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' font-size='34' font-family='Georgia' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2333191c'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-size='38' font-family='Georgia' fill='%23fff8eb'%3EC%3C/text%3E%3C/svg%3E">
+    <link rel="preload" href="assets/chandlers-hero.jpg" as="image">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <header class="site-header">
       <a class="brand" href="#home" aria-label="Chandlers Coffee Shop home">
-        <span class="brand-mark">C</span>
-        <span>
-          <span class="brand-kicker">licensed coffee shop/bistro</span>
-          <span class="brand-name">Chandlers Coffee Shop</span>
-        </span>
+        <span class="brand-note">22A Torbay Road · Paignton</span>
+        <span class="brand-name">Chandlers</span>
       </a>
-      <nav aria-label="Primary navigation">
-        <a href="#home" aria-current="page">Home</a>
-        <a href="#menu">What to show</a>
-        <a href="#visit">Visit</a>
-        <a href="#contact">Contact</a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home" aria-current="page">The Cafe</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#photos">Photos</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="tel:+441803550900">01803&nbsp;550900</a></li>
+        </ul>
       </nav>
     </header>
 
-    <main id="main">
-      <section class="hero" id="home">
-        <div class="hero-photo" aria-hidden="true">
-          <div class="visual-card visual-card-main">
-            <span>Paignton</span>
-            <strong>Chandlers Coffee Shop</strong>
-          </div>
-          <div class="visual-card visual-card-side">
-            <span>Menu</span>
-            <strong>licensed coffee shop/bistro</strong>
+    <main id="main-content">
+      <section class="hero" id="home" aria-labelledby="hero-title" data-hero>
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/chandlers-hero.jpg" alt="">
+        </div>
+
+        <div class="hero-inner">
+          <p class="kicker" data-reveal>Breakfast · Lunch · Afternoon tea</p>
+          <h1 id="hero-title" data-reveal>
+            Cream teas.<br>
+            Fresh lunches.<br>
+            A licensed cafe.
+          </h1>
+          <p class="hero-copy" data-reveal>
+            A family-run Torbay Road cafe for coffee, classic breakfasts, light lunches, and afternoon tea close to Paignton seafront.
+          </p>
+          <div class="hero-actions" data-reveal>
+            <a class="button primary" href="tel:+441803550900">Call us</a>
+            <a class="button secondary" href="#menu">See the menu</a>
           </div>
         </div>
-        <div class="hero-copy">
-          <p class="eyebrow">Paignton · visitor-ready concept</p>
-          <h1>Home-cooked lunches, cream teas, and a licensed bistro rhythm.</h1>
-          <p>A focused one-page concept for Chandlers Coffee Shop, built around what visitors need first: what it is, why to stop, where to go, and how to check the latest details.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="#visit">Plan a visit</a>
-            <a class="button secondary" href="mailto:linda.wakeling@hotmail.co.uk">Email the team</a>
-          </div>
-        </div>
-        <aside class="proof-panel" aria-label="Concept focus">
-          <span>Concept focus</span>
-          <strong>Home-cooked meals, cream teas</strong>
+
+        <aside class="hero-strip" aria-label="Quick visit details">
+          <a href="tel:+441803550900">
+            <span>Call</span>
+            <strong>01803&nbsp;550900</strong>
+          </a>
+          <a href="#visit">
+            <span>Find us</span>
+            <strong>22A Torbay Road, Paignton TQ4 6AF</strong>
+          </a>
+          <a href="#menu">
+            <span>On the menu</span>
+            <strong>Breakfast · lunch · cream tea · hot drinks</strong>
+          </a>
+          <a href="https://ratings.food.gov.uk/business/1826159" target="_blank" rel="noopener">
+            <span>Food hygiene</span>
+            <strong>5 rating · inspected 30 Mar 2026</strong>
+          </a>
         </aside>
       </section>
 
-      <section class="intro section-shell">
-        <div>
-          <p class="eyebrow">Why this first screen</p>
-          <h2>A sharper online welcome for people choosing where to stop today.</h2>
-        </div>
-        <p>
-          This demo is built for a small independent business that needs the essentials to work quickly on mobile:
-          a strong first image, a clear reason to visit, visible contact details, and enough local context to help
-          tourists decide without digging through directories.
-        </p>
-      </section>
+      <section class="story-section section-shell" id="the-cafe" aria-labelledby="story-title">
+        <div class="story-layout">
+          <figure class="story-image motion-card" data-reveal>
+            <img src="assets/chandlers-interior.jpg" alt="Inside Chandlers Coffee Shop with warm seating and a relaxed cafe counter" width="700" height="423">
+          </figure>
 
-      <section class="menu section-shell" id="menu">
-        <div class="section-heading">
-          <p class="eyebrow">Home page content</p>
-          <h2>Lead with the details that make Chandlers Coffee Shop easier to choose.</h2>
-        </div>
-        <div class="feature-grid">
-          <article>
-            <span>01</span>
-            <h3>Food and drink first</h3>
-            <p>Use a compact menu preview, real product photos, and daily or seasonal notes instead of making visitors hunt on social media.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Local proof</h3>
-            <p>Make the Paignton setting part of the story, with directions, nearby landmarks, and a clear mobile map prompt.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Quick contact</h3>
-            <p>Keep the public email, latest channels, and opening caveats visible so the page feels useful rather than decorative.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="visit" id="visit">
-        <div class="section-shell visit-grid">
-          <div>
-            <p class="eyebrow">Visit signal</p>
-            <h2>Chandlers Coffee Shop should be findable before a visitor reaches the street.</h2>
-            <ul class="visit-list">
-              <li>menu-led dining story</li>
-              <li>booking and opening prompts</li>
-              <li>strong food-led first screen</li>
+          <div class="story-copy" data-reveal>
+            <p class="fine-label">The cafe</p>
+            <h2 id="story-title">A proper cafe stop between Paignton town and the seafront.</h2>
+            <p>
+              Chandlers is listed by English Riviera as a family-run licensed cafe serving breakfast, lunch, afternoon teas, hot drinks, and cold drinks from 22A Torbay Road.
+            </p>
+            <ul class="feature-list" aria-label="Chandlers highlights">
+              <li>Family-run cafe with indoor and outdoor seating.</li>
+              <li>Licensed bistro feel for lunch and afternoon visits.</li>
+              <li>Easy walking distance from Paignton station, beach, and pier.</li>
             </ul>
           </div>
-          <div class="map-card">
-            <span>Paignton Devon</span>
-            <strong>Chandlers Coffee Shop</strong>
-            <p>Replace this concept panel with a live Google map, fresh exterior photo, and current opening hours once the business confirms final details.</p>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-shell">
+          <div class="section-heading" data-reveal>
+            <p class="fine-label">Menu highlights</p>
+            <h2 id="menu-title">Breakfast, lunch, afternoon tea, and homemade-style cafe plates.</h2>
+            <p>
+              Public listings point to a broad cafe menu rather than a single product: breakfast, lunch, cream teas, cakes, coffee, and soft drinks. Check by phone for today's specials and table availability.
+            </p>
+          </div>
+
+          <div class="menu-board motion-card" data-reveal>
+            <article class="menu-feature">
+              <span>Afternoon stop</span>
+              <h3>Cream tea and hot drinks</h3>
+              <p>Tea, coffee, cake, and a gentler afternoon pace close to Paignton's busiest visitor routes.</p>
+            </article>
+
+            <p class="sr-only" id="selected-menu-items">Selected menu categories</p>
+            <ul class="menu-list" aria-describedby="selected-menu-items">
+              <li>
+                <h3>Breakfast</h3>
+                <p>Classic cafe breakfasts and hot drinks for the start of a seafront day.</p>
+              </li>
+              <li>
+                <h3>Lunch</h3>
+                <p>Fresh lunch plates, sandwiches, and bistro-style daytime options.</p>
+              </li>
+              <li>
+                <h3>Afternoon tea</h3>
+                <p>Cream teas, cakes, and lighter plates for a slower visit.</p>
+              </li>
+              <li>
+                <h3>Licensed cafe</h3>
+                <p>A relaxed setting for cold drinks and later lunch choices.</p>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="audit section-shell">
-        <div>
-          <p class="eyebrow">Observed opportunity</p>
-          <h2>The current online presence leaves value on the table.</h2>
+      <section class="gallery-section section-shell" id="photos" aria-labelledby="gallery-title">
+        <div class="gallery-heading" data-reveal>
+          <p class="fine-label">At the table</p>
+          <h2 id="gallery-title">A familiar cafe counter, proper plates, and an easy Torbay Road frontage.</h2>
         </div>
-        <p>no clear modern owned site found from listing</p>
+
+        <div class="image-ledger" data-reveal>
+          <figure class="image-tile wide motion-card">
+            <img src="assets/chandlers-food.jpg" alt="Cafe lunch plate and hot drink at Chandlers Coffee Shop" width="700" height="423">
+            <figcaption>Lunch and coffee.</figcaption>
+          </figure>
+          <figure class="image-tile motion-card">
+            <img src="assets/chandlers-cream-tea.jpg" alt="Cream tea and cafe table setting at Chandlers Coffee Shop" width="700" height="423">
+            <figcaption>Cream tea moments.</figcaption>
+          </figure>
+          <figure class="image-tile tall motion-card">
+            <img src="assets/chandlers-table.jpg" alt="Chandlers table setting with cafe food and drinks" width="700" height="423">
+            <figcaption>Simple cafe comfort.</figcaption>
+          </figure>
+        </div>
       </section>
 
-      <section class="contact" id="contact">
-        <div class="section-shell contact-inner">
-          <div>
-            <p class="eyebrow">Demo handoff</p>
-            <h2>Built as a starting point for a practical EUR 1000 website upgrade.</h2>
-            <p>High: licensed bistro with broad menu and tourist footfall</p>
+      <section class="visit-section" id="visit" aria-labelledby="visit-title">
+        <div class="section-shell visit-layout">
+          <div class="visit-copy" data-reveal>
+            <p class="fine-label">Visit</p>
+            <h2 id="visit-title">Find Chandlers on Torbay Road, close to the station and seafront route.</h2>
+            <p>
+              English Riviera lists Chandlers Coffee Shop at 22A Torbay Road, Paignton TQ4 6AF. Use the map below for directions, and call ahead for same-day hours, larger tables, and menu availability.
+            </p>
+            <div class="visit-actions">
+              <a class="button primary" href="https://www.google.com/maps/search/?api=1&amp;query=Chandlers%20Coffee%20Shop%2C%2022A%20Torbay%20Road%2C%20Paignton%20TQ4%206AF" target="_blank" rel="noopener">Open Google Maps</a>
+              <a class="button tertiary" href="tel:+441803550900">Call 01803 550900</a>
+            </div>
           </div>
-          <a class="button primary" href="mailto:linda.wakeling@hotmail.co.uk">linda.wakeling@hotmail.co.uk</a>
+
+          <div class="visit-stack">
+            <figure class="map-card motion-card" data-reveal>
+              <iframe
+                title="Google map showing Chandlers Coffee Shop on Torbay Road in Paignton"
+                src="https://www.google.com/maps?q=Chandlers%20Coffee%20Shop%2C%2022A%20Torbay%20Road%2C%20Paignton%20TQ4%206AF&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <figcaption>
+                Drag or zoom the map to preview the area.
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Chandlers%20Coffee%20Shop%2C%2022A%20Torbay%20Road%2C%20Paignton%20TQ4%206AF" target="_blank" rel="noopener">Open in Google Maps</a>.
+              </figcaption>
+            </figure>
+
+            <aside class="facts-card motion-card" data-reveal aria-label="Visit facts">
+              <dl>
+                <div><dt>Address</dt><dd>22A Torbay Road, Paignton TQ4 6AF</dd></div>
+                <div><dt>Phone</dt><dd><a href="tel:+441803550900">01803&nbsp;550900</a></dd></div>
+                <div><dt>Listed as</dt><dd>Family-run licensed cafe</dd></div>
+                <div><dt>Food hygiene</dt><dd>Rating 5, inspected 30 March 2026</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="hours-section section-shell" id="hours" aria-labelledby="hours-title">
+        <div class="hours-layout">
+          <div class="hours-copy" data-reveal>
+            <p class="fine-label">Opening times</p>
+            <h2 id="hours-title">Check the same-day details before making a special trip.</h2>
+            <p>
+              Public directories currently give the address and phone more consistently than a full verified hours table. This page keeps the call and map actions visible so visitors can confirm today's service quickly.
+            </p>
+          </div>
+
+          <div class="time-table motion-card" data-reveal>
+            <dl>
+              <div><dt>Breakfast</dt><dd>Call for today's start time</dd></div>
+              <div><dt>Lunch</dt><dd>Fresh cafe plates and hot drinks</dd></div>
+              <div><dt>Afternoon</dt><dd>Tea, coffee, cakes, cream tea</dd></div>
+              <div><dt>Before travelling</dt><dd><a href="tel:+441803550900">01803&nbsp;550900</a></dd></div>
+            </dl>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="section-shell footer-inner">
-        <span>Chandlers Coffee Shop</span>
-        <a href="https://www.englishriviera.co.uk/food-and-drink/by-type/cafes-and-tea-rooms?p=8" target="_blank" rel="noopener">Research source</a>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>Chandlers Coffee Shop</strong>
+          <p>Breakfast, lunch, cream teas, and coffee on Torbay Road in Paignton.</p>
+        </div>
+        <nav aria-label="Footer links">
+          <a href="https://www.englishriviera.co.uk/food-and-drink/chandlers-coffee-shop-paignton-p2148003" target="_blank" rel="noopener">English Riviera</a>
+          <a href="https://ratings.food.gov.uk/business/1826159" target="_blank" rel="noopener">FSA rating</a>
+          <a href="mailto:linda.wakeling@hotmail.co.uk">Email</a>
+        </nav>
       </div>
     </footer>
   </body>

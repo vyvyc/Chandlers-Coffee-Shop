@@ -1,18 +1,25 @@
 # Chandlers Coffee Shop
 
-Static homepage concept for Chandlers Coffee Shop in Paignton Devon.
+Static one-page website redesign for Chandlers Coffee Shop / Chandlers Cafe in Paignton.
 
 Live demo target: https://vyvyc.github.io/Chandlers-Coffee-Shop/
 
-## Source
+## Built Content
 
-- Primary public source: https://www.englishriviera.co.uk/food-and-drink/by-type/cafes-and-tea-rooms?p=8
-- Public outreach email: linda.wakeling@hotmail.co.uk
+- Photo-led hero in the supplied English country inn reference style.
+- Menu-led sections for breakfast, lunch, afternoon tea, cream tea, and licensed cafe use.
+- Local photo gallery using downloaded public listing imagery.
+- Google Maps embed and direct Google Maps action.
+- Visit facts with address, phone, and verified FSA rating.
 
-## Positioning
+## Verified Public Details
 
-Home-cooked lunches, cream teas, and a licensed bistro rhythm.
+- Address: 22A Torbay Road, Paignton TQ4 6AF
+- Phone: 01803 550900
+- Food hygiene: Rating 5, inspected 30 March 2026
+- Primary source: https://www.englishriviera.co.uk/food-and-drink/chandlers-coffee-shop-paignton-p2148003
+- FSA source: https://ratings.food.gov.uk/business/1826159
 
-## Observed Website Opportunity
+## Notes
 
-no clear modern owned site found from listing
+This is a speculative redesign. Opening hours, current menu items, image permissions, and official business ownership should be confirmed before presenting it as the business's production website.
