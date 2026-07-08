@@ -4,28 +4,39 @@ const sections = navLinks
   .map((link) => document.querySelector(link.getAttribute('href')))
   .filter(Boolean);
 
-const setHeaderState = () => {
-  header?.classList.toggle('is-compact', window.scrollY > 18);
-};
-
-const setCurrentNav = () => {
-  if (!sections.length) return;
-
-  const marker = window.scrollY + Math.min(window.innerHeight * 0.42, 380);
-  const current = sections.reduce((active, section) => (
-    section.offsetTop <= marker ? section : active
-  ), sections[0]);
-
+const setCurrentNav = (id) => {
   navLinks.forEach((link) => {
-    const isCurrent = link.getAttribute('href') === `#${current.id}`;
-    link.toggleAttribute('aria-current', isCurrent);
-    if (isCurrent) link.setAttribute('aria-current', 'page');
+    const isCurrent = link.getAttribute('href') === `#${id}`;
+    if (isCurrent) {
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.removeAttribute('aria-current');
+    }
   });
 };
+
+setCurrentNav(sections[0]?.id);
 
 const revealItems = document.querySelectorAll('[data-reveal]');
 
 if ('IntersectionObserver' in window) {
+  const headerObserver = new IntersectionObserver(([entry]) => {
+    header?.classList.toggle('is-compact', !entry.isIntersecting);
+  });
+  const headerSentinel = document.createElement('span');
+  headerSentinel.className = 'header-sentinel';
+  document.body.prepend(headerSentinel);
+  headerObserver.observe(headerSentinel);
+
+  const sectionObserver = new IntersectionObserver((entries) => {
+    const visible = entries
+      .filter((entry) => entry.isIntersecting)
+      .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+    if (visible?.target?.id) setCurrentNav(visible.target.id);
+  }, { rootMargin: '-36% 0px -52% 0px', threshold: [0.12, 0.35, 0.6] });
+
+  sections.forEach((section) => sectionObserver.observe(section));
+
   const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
@@ -37,14 +48,5 @@ if ('IntersectionObserver' in window) {
   revealItems.forEach((item) => revealObserver.observe(item));
 } else {
   revealItems.forEach((item) => item.classList.add('is-visible'));
+  setCurrentNav(sections[0]?.id);
 }
-
-window.addEventListener('scroll', () => {
-  setHeaderState();
-  setCurrentNav();
-}, { passive: true });
-
-window.addEventListener('resize', setCurrentNav);
-
-setHeaderState();
-setCurrentNav();

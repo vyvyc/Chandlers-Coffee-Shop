@@ -101,6 +101,14 @@ section {
   border: 0;
 }
 
+.header-sentinel {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
 :focus-visible {
   outline: 3px solid color-mix(in srgb, var(--gold) 70%, white);
   outline-offset: 4px;
@@ -183,6 +191,20 @@ section {
 .site-nav a:hover,
 .site-nav a[aria-current="page"] {
   color: var(--wine);
+}
+
+.site-nav a.nav-cta {
+  min-height: 44px;
+  padding: 0 1.08rem;
+  color: #fff8eb;
+  background: var(--wine-deep);
+  border: 1px solid var(--wine-deep);
+}
+
+.site-nav a.nav-cta:hover {
+  color: #fff8eb;
+  background: var(--wine);
+  border-color: var(--wine);
 }
 
 .site-nav a:active,
@@ -714,7 +736,7 @@ dd {
   }
 
   .hero {
-    min-height: 78dvh;
+    min-height: 86dvh;
     margin-top: 0;
   }
 
@@ -776,8 +798,29 @@ dd {
     font-size: 1.42rem;
   }
 
+  .site-header {
+    padding-inline: 0.85rem;
+  }
+
+  .site-nav ul {
+    width: 100%;
+    min-width: 0;
+    justify-content: space-between;
+    gap: 0.42rem;
+  }
+
+  .site-nav a {
+    min-height: 36px;
+    font-size: 0.66rem;
+  }
+
+  .site-nav a.nav-cta {
+    min-height: 40px;
+    padding: 0 0.7rem;
+  }
+
   .hero {
-    min-height: auto;
+    min-height: 100dvh;
   }
 
   .hero-media img {
@@ -785,7 +828,7 @@ dd {
   }
 
   .hero-inner {
-    padding: 4.2rem 0 11rem;
+    padding: 4.2rem 0 14rem;
   }
 
   .hero h1 {
@@ -806,11 +849,17 @@ dd {
   }
 
   .hero-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    position: relative;
+    grid-template-columns: 1fr;
+    margin-top: -9rem;
   }
 
   .hero-strip a {
     padding: 0.72rem 0.8rem;
+  }
+
+  .hero-strip span {
+    margin-bottom: 0.12rem;
   }
 
   .story-section,

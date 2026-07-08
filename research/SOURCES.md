@@ -20,16 +20,16 @@ This is a speculative redesign/demo site. Confirm all opening hours, current men
 - Rating: `5`
 - Rating date: `2026-03-30`
 
-## Image Sources
+## Image Generation
 
-Images were downloaded from the English Riviera listing's public image URLs and stored locally.
+The current website images were regenerated with the requested image-generation channel for a high-end commercial photography treatment. Prompt files are stored in `prompts/`.
 
-- `assets/chandlers-hero.jpg` from `Chandlers1_346087886.jpg`
-- `assets/chandlers-food.jpg` from `Chandlers2_1210926957.jpg`
-- `assets/chandlers-interior.jpg` from `Chandlers3_1341393768.jpg`
-- `assets/chandlers-cream-tea.jpg` from `Chandlers4_1406714699.jpg`
-- `assets/chandlers-table.jpg` from `Chandlers5_1202215544.jpg`
-- Raw downloaded files are kept in `raw-assets/` for traceability.
+- `assets/chandlers-hero.jpg` from `prompts/chandlers-hero.prompt.txt`
+- `assets/chandlers-food.jpg` from `prompts/chandlers-food.prompt.txt`
+- `assets/chandlers-interior.jpg` from `prompts/chandlers-interior.prompt.txt`
+- `assets/chandlers-cream-tea.jpg` from `prompts/chandlers-cream-tea.prompt.txt`
+- `assets/chandlers-table.jpg` from `prompts/chandlers-table.prompt.txt`
+- Earlier public listing downloads are retained in `raw-assets/` only for traceability and visual context.
 
 ## Content Assumptions
 

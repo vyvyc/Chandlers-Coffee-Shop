@@ -8,7 +8,7 @@ Live demo target: https://vyvyc.github.io/Chandlers-Coffee-Shop/
 
 - Photo-led hero in the supplied English country inn reference style.
 - Menu-led sections for breakfast, lunch, afternoon tea, cream tea, and licensed cafe use.
-- Local photo gallery using downloaded public listing imagery.
+- Local photo gallery using newly generated commercial photography, guided by public listing context and saved prompts.
 - Google Maps embed and direct Google Maps action.
 - Visit facts with address, phone, and verified FSA rating.
 
@@ -22,4 +22,4 @@ Live demo target: https://vyvyc.github.io/Chandlers-Coffee-Shop/
 
 ## Notes
 
-This is a speculative redesign. Opening hours, current menu items, image permissions, and official business ownership should be confirmed before presenting it as the business's production website.
+This is a speculative redesign. Opening hours, current menu items, and official business ownership should be confirmed before presenting it as the business's production website. Site imagery is AI-generated for the demo and should be replaced or approved before official commercial use.
